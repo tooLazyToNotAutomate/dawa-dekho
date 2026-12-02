@@ -2,7 +2,7 @@
   "name": "Dawa Dekho",
   "short_name": "Dawa Dekho",
   "description": "Live open/closed and medicine-stock status for Basthi Dawakhanas.",
-  "start_url": "./",
+  "start_url": "index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#F2F6F6",

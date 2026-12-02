@@ -1,7 +1,7 @@
 // Offline support: network first, fall back to the cached copy when there is no signal.
-const CACHE = 'dd-v1';
+const CACHE = 'dd-v2';
 const FILES = [
-  './', 'index.html', 'clinic/', 'clinic/index.html', 'demo.html', 'manifest.webmanifest', 'clinic/manifest.webmanifest',
+  'index.html', 'clinic/', 'clinic/index.html', 'demo.html', 'manifest.webmanifest', 'clinic/manifest.webmanifest',
   'assets/css/app.css',
   'assets/js/config.js', 'assets/js/core.js', 'assets/js/data.js', 'assets/js/i18n.js', 'assets/js/icons.js', 'assets/js/patient.js', 'assets/js/clinic.js',
   'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/clinic-192.png',
